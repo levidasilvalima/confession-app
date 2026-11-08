@@ -102,7 +102,7 @@ Depois do primeiro acesso, o app funciona **sem internet**.
 
 ```
 confissao-pwa/
-├── public/                     # favicon e ícones do PWA
+├── public/                     # favicon, ícones do PWA, pintura da tela inicial e logo
 ├── scripts/                    # utilitários de desenvolvimento (não vão para o build)
 │   ├── build-questions.mjs     # PDF → questions.json + prayers.json
 │   ├── extract-pdf.mjs         # despeja o texto bruto do PDF (depuração)

@@ -200,6 +200,20 @@ export function SummaryScreen({ estado, onRevisar, onApagar }: Props) {
         <p className="text-center text-base text-stone-500">
           Apaga todas as respostas deste aparelho e volta ao início.
         </p>
+        
+        {/* Rodapé com a logo. A imagem tem margens transparentes em cima e embaixo:
+            as margens negativas (em % da largura) recortam esse espaço vazio. */}
+        <div className="mx-auto mt-10 w-full max-w-xs overflow-hidden">
+          <img
+            src={`${import.meta.env.BASE_URL}saomauro.webp`}
+            alt="Fraternidade São Mauro — Associação São Mauro para Educação e Cultura"
+            width={800}
+            height={394}
+            loading="lazy"
+            decoding="async"
+            className="-mt-[9.5%] -mb-[16%] w-full"
+          />
+        </div>
       </footer>
     </div>
   );

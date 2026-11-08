@@ -21,6 +21,18 @@ export function StartScreen({ temProgresso, onIniciar }: Props) {
           <p className="mt-2 text-lg text-stone-600">Exame de consciência</p>
         </header>
 
+        {/* Mesma largura e moldura dos cartões de instruções; recortada para não empurrar o conteúdo. */}
+        <figure className="mb-5 overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-stone-200">
+          <img
+            src={`${import.meta.env.BASE_URL}confissao.jpeg`}
+            alt="Pintura de uma mulher ajoelhada no confessionário, confessando-se a um sacerdote."
+            width={1295}
+            height={1600}
+            decoding="async"
+            className="aspect-[4/3] w-full object-cover object-[50%_40%]"
+          />
+        </figure>
+
         <p className="mb-5 flex items-start gap-3 rounded-2xl bg-emerald-50 p-4 text-base text-emerald-900 ring-1 ring-emerald-200">
           <span aria-hidden="true" className="text-xl leading-none">
             🔒
@@ -62,6 +74,20 @@ export function StartScreen({ temProgresso, onIniciar }: Props) {
             </li>
           </ul>
         </section>
+
+        {/* Rodapé com a logo. A imagem tem margens transparentes em cima e embaixo:
+            as margens negativas (em % da largura) recortam esse espaço vazio. */}
+        <div className="mx-auto mt-10 w-full max-w-xs overflow-hidden">
+          <img
+            src={`${import.meta.env.BASE_URL}saomauro.webp`}
+            alt="Fraternidade São Mauro — Associação São Mauro para Educação e Cultura"
+            width={800}
+            height={394}
+            loading="lazy"
+            decoding="async"
+            className="-mt-[9.5%] -mb-[16%] w-full"
+          />
+        </div>
       </main>
 
       <footer className="sticky bottom-0 -mx-5 bg-gradient-to-t from-pergaminho via-pergaminho to-transparent px-5 pt-6 pb-seguro">
